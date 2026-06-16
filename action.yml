@@ -1,0 +1,7 @@
+name: 'lockfile-qa redirect source'
+description: 'Fixture action used to exercise repo-rename redirect detection in the lockfile resolver.'
+runs:
+  using: 'composite'
+  steps:
+    - run: echo "Hello from redirect-source fixture action!"
+      shell: bash
